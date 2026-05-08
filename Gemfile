@@ -43,9 +43,13 @@ gem "image_processing", "~> 1.2"
 # Use the OpenWeather API
 gem "open-weather-ruby-client"
 
+# For getting the city from an address
+gem "geocoder", "~> 1.8"
+
 # Styling
 gem "tailwindcss-rails"
 
+gem "dotenv-rails"
 
 group :development, :test do
   # See https://guides.rubyonrails.org/debugging_rails_applications.html#debugging-with-the-debug-gem
@@ -70,4 +74,5 @@ group :test do
   # Use system testing [https://guides.rubyonrails.org/testing.html#system-testing]
   gem "capybara"
   gem "selenium-webdriver"
+  gem "rspec-rails", "~> 8.0"
 end
