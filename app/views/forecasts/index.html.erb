@@ -1,0 +1,14 @@
+<div>
+  <h1>Weather Report</h1>
+  <p>Welcome to the Weather Report app!</p>
+
+  <% flash.each do |_type, message| %>
+    <div role="alert"><%= message %></div>
+  <% end %>
+
+  <form action="<%= forecasts_search_path %>" method="post">
+    <%= csrf_meta_tags %>
+    <input type="text" name="address" placeholder="Enter location" required>
+    <button type="submit">Search</button>
+  </form>
+</div>

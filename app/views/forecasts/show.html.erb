@@ -1,0 +1,13 @@
+<div>
+  <h1>Weather Report for <%= @forecast.city %></h1>
+
+  <% if @forecast %>
+    <p>Temperature: <%= formatted_temperature(@forecast, :temperature, @forecast.system) %></p>
+    <p>Low: <%= formatted_temperature(@forecast, :low, @forecast.system) %></p>
+    <p>High: <%= formatted_temperature(@forecast, :high, @forecast.system) %></p>
+
+    <p><em>Data cached at: <%= @cached_at.strftime("%Y-%m-%d %H:%M:%S") %></em></p>
+  <% else %>
+    <p>No forecast available for this location.</p>
+  <% end %>
+</div>
